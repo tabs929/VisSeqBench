@@ -1,0 +1,13 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Apple Numbers spreadsheets (not used by the code; CSVs are the source of truth)
+*.numbers
+
+# Montage input frames (~60 MB; only needed for optional src/captioning.py).
+# Regenerate/obtain separately rather than tracking in git.
+reduced images/

@@ -1,0 +1,3 @@
+model,n_images,action_f1_macro,action_precision_macro,action_recall_macro,object_f1_macro,object_precision_macro,object_recall_macro,action_f1_micro,object_f1_micro,bleu,rougeL,meteor,lcs_ratio,kendall_tau,bertscore_f1,embed_cosine
+ChatGPT-4.1,12,0.2963,0.2314,0.4417,0.3938,0.3228,0.5367,0.2914,0.3969,0.0207,0.1652,0.2891,0.3537,0.198,0.8432,0.6643
+Claude-3.7-Sonnet,12,0.3457,0.3045,0.4189,0.3113,0.2398,0.4629,0.3379,0.3127,0.0228,0.2001,0.2977,0.3987,0.2135,0.864,0.6982

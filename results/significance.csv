@@ -1,0 +1,7 @@
+model_a,model_b,metric,mean_diff_a_minus_b,p_value,n_images
+ChatGPT-4.1,Claude-3.7-Sonnet,action_f1,-0.0494,0.0678,12
+ChatGPT-4.1,Claude-3.7-Sonnet,object_f1,0.0825,0.0042,12
+ChatGPT-4.1,Claude-3.7-Sonnet,meteor,-0.0087,0.3198,12
+ChatGPT-4.1,Claude-3.7-Sonnet,lcs_ratio,-0.045,0.1644,12
+ChatGPT-4.1,Claude-3.7-Sonnet,bertscore_f1,-0.0209,0.0,12
+ChatGPT-4.1,Claude-3.7-Sonnet,embed_cosine,-0.0339,0.0442,12
